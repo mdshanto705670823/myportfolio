@@ -13,7 +13,7 @@ export const Home = () => {
             <div className="md:relative ">
               <img
                 src={cover}
-                className=" w-[20rem] md:w-[25rem] md:h-fit md:absolute md:bottom-21 md:right-20 bottom-10 right-10 rounded-2xl md:rounded-full"
+                className=" w-[20rem] md:w-[25rem] md:h-fit md:absolute md:bottom-21 md:right-20 bottom-10 right-10 rounded-2xl md:rounded-full max-[1024px]:right-5 max-[1024px]:bottom-6"
               />
               <img
                 className="md:w-[35rem] hidden md:block "
@@ -39,16 +39,15 @@ export const Home = () => {
                   My Resume
                 </button>
               </div>
-             
-                <ul className="grid grid-cols-3 md:grid-cols-6 items-center justify-center gap-10 mt-4">
-                  <li>HTML5</li>
-                  <li>CSS</li>
-                  <li>Javascript</li>
-                  <li>React</li>
-                  <li>Git</li>
-                  <li>Github</li>
-                </ul>
-              
+
+              <ul className="grid grid-cols-3 md:grid-cols-6 items-center justify-center gap-10 mt-4">
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>Javascript</li>
+                <li>React</li>
+                <li>Git</li>
+                <li>Github</li>
+              </ul>
             </div>
           </div>
         </div>
