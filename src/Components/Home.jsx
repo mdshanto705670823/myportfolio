@@ -3,9 +3,12 @@ import cover from "../assets/portfolio-cover.png";
 import banner from "../assets/rouded.png";
 import { About } from "./About";
 import { Link } from "react-router";
+<<<<<<< HEAD
 import { Skills } from "./Skills";
 import { Project } from "./Project";
 import { Contact } from "./Contact";
+=======
+>>>>>>> dfae9058f4f34c319733fc9a4e8a7820f486b558
 
 export const Home = () => {
   return (
@@ -56,9 +59,12 @@ export const Home = () => {
         </div>
       </div>
       <About />
+<<<<<<< HEAD
       <Skills />
       <Project />
       <Contact />
+=======
+>>>>>>> dfae9058f4f34c319733fc9a4e8a7820f486b558
     </>
   );
 };
